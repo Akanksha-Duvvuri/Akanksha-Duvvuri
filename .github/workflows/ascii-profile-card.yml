@@ -14,18 +14,28 @@ concurrency:
 
 jobs:
   card:
-  lines:
-    - { type: header, text: 'Akanksha Duvvuri' }
-    - { type: kv, key: Role, value: 'CSE Undergrad & Student Researcher' }
-    - { type: kv, key: OS, value: 'Arch Linux' }
-    - { type: kv, key: WM, value: 'Hyprland' }
-    - { type: blank }
-    - { type: section, title: 'Interests' }
-    - { type: kv, key: Research, value: 'Network Science, Graph ML' }
-    - { type: kv, key: Exploring, value: 'AI/ML, Cybersecurity' }
-    - { type: blank }
-    - { type: section, title: 'GitHub Stats' }
-    - { type: kv, key: Languages, value: '{topLanguages}' }
-    - { type: kv, key: Repos, value: '{repos}' }
-    - { type: kv, key: Stars, value: '{stars}' }
-    - { type: kv, key: Contributions, value: '{contributions}' }
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: hu553in/ascii-profile-card@v1
+        with:
+          branch: output
+          config: |
+            card:
+              lines:
+                - { type: header, text: 'Akanksha Duvvuri' }
+                - { type: kv, key: Role, value: 'CSE Undergrad & Student Researcher' }
+                - { type: kv, key: OS, value: 'Arch Linux' }
+                - { type: kv, key: WM, value: 'Hyprland' }
+                - { type: blank }
+                - { type: section, title: 'Interests' }
+                - { type: kv, key: Research, value: 'Network Science' }
+                - { type: kv, key: Exploring, value: 'AI/ML, Cybersecurity' }
+                - { type: blank }
+                - { type: section, title: 'GitHub Stats' }
+                - { type: kv, key: Languages, value: '{topLanguages}' }
+                - { type: kv, key: Repositories, value: '{repos}' }
+                - { type: kv, key: Stars, value: '{stars}' }
+                - { type: kv, key: Contributions, value: '{contributions}' }
