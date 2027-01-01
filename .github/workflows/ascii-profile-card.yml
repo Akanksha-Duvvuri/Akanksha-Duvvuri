@@ -23,7 +23,7 @@ jobs:
           config: |
             card:
               lines:
-                - { type: header, text: 'Your Name' }
-                - { type: kv, key: Role, value: 'What you do' }
+                - { type: header, text: 'Akanksha D' }
+                - { type: kv, key: Role, value: 'CS' }
                 - { type: section, title: 'GitHub stats' }
                 - { type: kv, key: Stars, value: '{stars}' }
