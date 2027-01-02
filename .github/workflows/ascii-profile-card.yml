@@ -31,7 +31,7 @@ jobs:
                 - { type: kv, key: WM, value: 'Hyprland' }
                 - { type: blank }
                 - { type: section, title: 'GitHub Stats' }
-                - { type: kv, key: Languages, value: '{Languages}' }
+                - { type: kv, key: Languages, value: 'C, C++, TS, Python' }
                 - { type: kv, key: Repositories, value: '{repos}' }
                 - { type: kv, key: Stars, value: '{stars}' }
                 - { type: kv, key: Contributions, value: '{contributions}' }
